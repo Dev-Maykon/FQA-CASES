@@ -1,0 +1,30 @@
+ID: Terra_DP_001
+Title: Item duplication
+Severity: S2-Medium Severity
+
+Summary: The bug allows the player to duplicate any item by desynchronizing the game's saved data.
+
+Reproducibility:
+
+Precoditions:Autosave off, one chest, any item to duplicate, one method to die (for exemplo, lava) and the character cannot be medium or higher difficulty.
+
+Steps:
+Turn off "Autosave" in settings
+Put your item(s) in a chest
+Close the chest
+Save and exit the world
+Enter the world again
+Take the all item(s) that you put in the chest
+Kill your character
+When the time shows up, quivkly force close the game (alt+F4)
+Re-open the game
+go to the world again with the same character
+
+Status: working on all versions
+
+Actual result: Your character will be with the same item(s) from the chest.
+Expected result: Just your character will be with the item(s).
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V
