@@ -1,0 +1,23 @@
+ID: Terra_LD_001
+Title: Liquid drain
+Severity: S3-Low Severity
+
+Summary: This bug allows the player to drain any liquid fast using coins.
+
+Reproducibility: 10/10
+
+Precoditions: A pile of coins, a liquid to drain and one free espace above the liquid.
+
+Steps:
+First, make a free space above the liquid using a block to separe.
+Put the pile of coins in free space
+Destroy the block between the pile and liquid
+
+Status: working on current version
+
+Actual result: After a time, the all liquid will be drained
+Expected result: The pile of coins will be destroyed or not.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V

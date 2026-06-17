@@ -1,0 +1,22 @@
+ID: Terra_LP_001
+Title: Liquid duplication
+Severity: S3-Low Severity
+
+Summary: This bug allows the player to duplicate all tips of liquid using one bucket.
+OBS: Using liquids other than water, the fall animations it's gonna be slower.
+
+Reproducibility: 10/10
+
+Precoditions: One bucket with any liquid, one block between two tanks (left needs to be one space and right no have a limit).
+
+Steps:
+Put and remove the liquid using the bucket
+
+Status: working on all versions
+
+Actual result: A big part of the liquid will fall to right, but the player will got the water before it's done.
+Expected result: The player cannot got the liquid during the fall animation.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V
