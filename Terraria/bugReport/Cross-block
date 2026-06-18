@@ -1,0 +1,23 @@
+ID: Terra_OW_001
+Title: Cross blocks
+Severity: S3-Low Severity
+
+Summary: This bug allows the player to cross blocks and atack behide wall.
+
+Reproducibility: 10/10
+
+Precoditions: One hammer or item with the same character to transform blocks in other models and any blocks (min 3).
+
+Steps:
+Do a wall using any blocks at the very least 3 blocks.
+Put the same quantity of blocks in front of the wall.
+Use the hammer (or other tool) one time in all blocks in front of the wall.
+
+Status: working on all versions
+
+Actual result: The player will cross the wall.
+Expected result: The player will just stop in front of the wall.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V

@@ -1,0 +1,23 @@
+ID: Terra_FM_001
+Title: Fast moviment
+Severity: S3-Low Severity
+
+Summary: This bug allows the player to moves fast.
+
+Reproducibility: 10/10
+
+Precoditions: One hammer or item with the same character to transform blocks in other models, any blocks and one platform.
+
+Steps:
+Do a row using any blocks with a free space between.
+Use a hammer (or other tool) four times in all blocks.
+At the front of the line, put the platform.
+
+Status: working on all versions
+
+Actual result: The player will move fast to the final of line.
+Expected result: The player will just move pressing walk button.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V
