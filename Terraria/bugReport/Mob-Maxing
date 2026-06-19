@@ -1,0 +1,25 @@
+ID: Terra_MM_001
+Title: Mob maxing
+Severity: S3-Medium Severity
+
+Summary: This bug allows the player to ultrapass the limit of entity on the screen, causing a series of bugs.
+
+Reproducibility: 10/10
+
+Precoditions: Bonnie statue or penguin statue, a prison to spawn those mobs, sistems to active all statues and for lest, blood moon event.
+
+Steps:
+Do a prison using blocks.
+Put all statues inside the prison.
+Make a sistem to active all statues.
+Active moon blood.
+Spawn to the limit of entities.
+
+Status: working on all versions
+
+Actual result: This bug have a series of result, for exemple: Armless skeletron prime, paralyzed plantera, headless golem, skip lunar event and more.
+Expected result: The mobs will stop to spawn after a limit.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/MFSStEimXcQ?si=xWIEB3YOsXeenB3V
