@@ -1,0 +1,23 @@
+ID: Cyber_CS_001
+Title: Car being spawned in front of the player.
+Severity: S-2 medium Severity
+
+Summary: Some randoms cars being spawned in front of the player while drive using motorcicle.
+
+Reproducibility: ???
+
+Precoditions: Be driving fast using a motocicle.
+
+Steps:
+Be driving fast a motocicle
+Look away from the road and look back
+
+Status: working on old version
+
+Actual result: Two cars spawned in front of the road.
+Expected result: No cars spawned.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/RXLohSvTKpg?si=FWwKrkG0F4jN-LbB
+Time: 06:32

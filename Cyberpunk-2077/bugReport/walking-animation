@@ -1,0 +1,27 @@
+ID: Cyber_WA_001
+Title: Walking animation bug
+Severity: S-3 Low Severity
+
+Summary: Walking animation in character's leg stoped to work after fall of a metal barrer.
+
+Reproducibility: ???
+
+Precoditions: Space to run for a long time, metal barrer in a ascent.
+
+Steps:
+First, start to run in a steaight place
+Jump in a metal barrer 
+Fall of this metal barrer and don't stop to run
+Go to an ascent with metal barrer
+jump in the metal batter and fall again
+If the walking SFX stopped, you did it.
+
+Status: working on old version
+
+Actual result: After fall of second barrer, walking animation and walking SFX will stop.
+Expected result: After fall of second barrer, walking animation and walking SFX will continue working.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/RXLohSvTKpg?si=FWwKrkG0F4jN-LbB
+Time: 00:19

@@ -1,0 +1,25 @@
+ID: Cyber_SK_001
+Title: Stealth kill bug
+Severity: S-1 high Severity
+
+Summary: After to use the mechanic "Stealth-kill" to kill, the game allows to use again in the same died npc.
+(OBS: Going to a wall, the main character will fly away).
+
+Reproducibility: ???
+
+Precoditions: One npc nearly dying.
+
+steps:
+Use "stealth-kill" to kill .
+Use "stealth-kill" again quickly.
+
+
+Status: working on old version
+
+Actual result: After to kill, the player can use "stealth-kill" again.
+Expected result: After to kill, the player cannot use "stealth-kill" again.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/RXLohSvTKpg?si=FWwKrkG0F4jN-LbB
+Time: 02:05
