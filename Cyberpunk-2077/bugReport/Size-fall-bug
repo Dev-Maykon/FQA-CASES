@@ -1,0 +1,24 @@
+ID: Cyber_FB_001
+Title: Size of the fall bug
+Severity: S-2 Medium Severity
+
+Summary: The player lose so much hp after to a slight fall.
+
+Reproducibility: ???
+
+Precoditions: No precoditions .
+
+Steps:
+Go to local marked in the screenshot
+Run over the barrers
+Slide to right
+
+Status: working on old version
+
+Actual result: The player will lose so much hp and might even die.
+Expected result: After fall, the player will not lose hp.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/RXLohSvTKpg?si=FWwKrkG0F4jN-LbB
+Time: 05:11

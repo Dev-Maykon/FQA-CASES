@@ -1,0 +1,24 @@
+ID: Cyber_CC_001
+Title: Car clipping bug
+Severity: S-1 high Severity
+
+Summary: After the player's car clipped the road, it was launched into the sky.
+
+Reproducibility: ???
+
+Precoditions: Car model: Archer Hella EC-D i360
+
+Steps:
+Go to local marked in the screenshot
+Drive the car into the road
+The car's speed must be greater than 30 km
+
+
+Status: working on old version.
+
+Actual result: After a time, the car will clip the road and be launched into the sky.
+
+Platform: All platforms.
+
+Video link: https://youtu.be/RXLohSvTKpg?si=FWwKrkG0F4jN-LbB
+Time: 08:52
